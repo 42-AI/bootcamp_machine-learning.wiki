@@ -33,11 +33,13 @@ $> which pip
 /goinfre/miniconda/bin/pip
 ```
 
-### Exercise 1 - Name of the exercise
+### Exercise 00 - Name of the exercise
 
-### Exercise 2 - Name of the exercise
+### Exercise 01 - Name of the exercise
 
-### Exercise 3 - Name of the exercise
+### Exercise 02 - Name of the exercise
 
-### Exercise 4 - Name of the exercise
+### Exercise 03 - Name of the exercise
+
+### Exercise 04 - Name of the exercise
 </code></pre>
