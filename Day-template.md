@@ -33,6 +33,8 @@ $> which pip
 /goinfre/miniconda/bin/pip
 ```
 
+## Algorithm
+
 ### Exercise 00 - Name of the exercise
 
 ### Exercise 01 - Name of the exercise
@@ -42,4 +44,14 @@ $> which pip
 ### Exercise 03 - Name of the exercise
 
 ### Exercise 04 - Name of the exercise
+
+
+## Feature Engineering
+
+### Exercise 00 - Name of the exercise
+
+
+## Model Evaluation
+
+### Exercise 00 - Name of the exercise
 </code></pre>
