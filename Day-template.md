@@ -33,6 +33,13 @@ $> which pip
 /goinfre/miniconda/bin/pip
 ```
 
+## Mathematical delights (continued)
+
+### Exercise 00 - Name of the exercise
+
+### Exercise 01 - Name of the exercise
+
+
 ## Algorithm
 
 ### Exercise 00 - Name of the exercise
