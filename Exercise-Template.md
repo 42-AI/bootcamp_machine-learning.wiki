@@ -55,7 +55,7 @@ where:
 - constant must be **float**
 - **if inputs are invalid, must return None**
 
-#####Example of instruction:
+##### Example of instruction:
 ```python
 
 def sum_(x, f):
