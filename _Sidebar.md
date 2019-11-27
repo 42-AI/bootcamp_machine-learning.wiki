@@ -1,10 +1,10 @@
-* [Home](https://github.com/42-AI/bootcamp_data-engineering/wiki)
+* [Home](https://github.com/42-AI/bootcamp_machine-learning/wiki)
 * **How to contribute ?**
-    * [Branches Organization](https://github.com/42-AI/bootcamp_data-engineering/wiki/Branches-organization)
-    * [Issues](https://github.com/42-AI/bootcamp_data-engineering/wiki/Issues)
-    * [Commits semantic](https://github.com/42-AI/bootcamp_data-engineering/wiki/Commits-semantic)
-    * [Pull/Merge requests](https://github.com/42-AI/bootcamp_data-engineering/wiki/Merge-requests)
+    * [Branches Organization](https://github.com/42-AI/bootcamp_machine-learning/wiki/Branches-organization)
+    * [Issues](https://github.com/42-AI/bootcamp_machine-learning/wiki/Issues)
+    * [Commits semantic](https://github.com/42-AI/bootcamp_machine-learning/wiki/Commits-semantic)
+    * [Pull/Merge requests](https://github.com/42-AI/bootcamp_machine-learning/wiki/Merge-requests)
 * **Templates**
-    * [Day](https://github.com/42-AI/bootcamp_data-engineering/wiki/Day-template)
-    * [Exercise](https://github.com/42-AI/bootcamp_data-engineering/wiki/Exercise-template)
-    * [Pdf Builder compatible markdown syntax](https://github.com/42-AI/bootcamp_data-engineering/wiki/Pdf-Builder-syntax)
+    * [Day](https://github.com/42-AI/bootcamp_machine-learning/wiki/Day-template)
+    * [Exercise](https://github.com/42-AI/bootcamp_machine-learning/wiki/Exercise-template)
+    * [Pdf Builder compatible markdown syntax](https://github.com/42-AI/bootcamp_machine-learning/wiki/Pdf-Builder-syntax)
