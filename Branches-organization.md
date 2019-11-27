@@ -10,7 +10,7 @@ There are 3 different levels of branches:
 
 * **dev** : This branch gathers finished exercices for a day (the day may be not finished but it allows us to see quickly finished days). `2 reviews` are needed to validate a pull request.
 
-* **dev/XX/PhaseY** : XX is the number of the day and Y the related Phase. This branch is the working branch where most of your commits are done. No reviews are needed to push into that branch.
+* **day/XX/PhaseY** : XX is the number of the day and Y the related Phase. This branch is the working branch where most of your commits are done. No reviews are needed to push into that branch.
 
 ## Day File Architecture
 
