@@ -66,7 +66,7 @@ applied element-wise, using a for-loop.
       f: has to be a function, a function to apply element-wise to the vector.
     Returns:
       The sum as a float.
-      None if x in a non-empty numpy.ndarray or if f is not a valid function.
+      None if x is a non-empty numpy.ndarray or if f is not a valid function.
     Raises:
       This function shouldn't raise any Exception.
     """
