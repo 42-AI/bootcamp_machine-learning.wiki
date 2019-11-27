@@ -12,7 +12,7 @@
 Description of the objective(s) of the exercise.
 
 **Instructions:**
-In the *.py file create the following function(s) as per the instruction below:
+In the *.py file create the following function(s) as per the instructions below:
 ```python
 def func(param_name):
     """
