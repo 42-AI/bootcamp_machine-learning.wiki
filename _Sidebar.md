@@ -7,4 +7,4 @@
 * **Templates**
     * [Day](https://github.com/42-AI/bootcamp_machine-learning/wiki/Day-template)
     * [Exercise](https://github.com/42-AI/bootcamp_machine-learning/wiki/Exercise-template)
-    * [Pdf Builder compatible markdown syntax](https://github.com/42-AI/bootcamp_machine-learning/wiki/Markdown-syntaxe-for-PDF-builder)
+    * [Pdf Builder compatible markdown syntax](https://github.com/42-AI/bootcamp_machine-learning/wiki/Markdown-syntax-for-PDF-builder)
