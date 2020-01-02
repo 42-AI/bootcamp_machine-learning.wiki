@@ -5,6 +5,8 @@
 | -----------------------:| ------------------ |
 |   Turn-in directory :   |  ex00              |
 |   Files to turn in :    |  *.py              |
+|   Authorized modules :  |                    |
+|   Forbidden modules :   |                    |
 |   Forbidden functions : |  None              |
 |   Remarks :             |  n/a               |
 
